@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Teacher Panel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<button onclick="window.location='index.html'">⌂</button>
+
+<h2>Teacher Dashboard</h2>
+
+<label for="numQuestions">Number of Questions (max 50):</label>
+<input type="number" id="numQuestions" min="1" max="50" placeholder="Enter number of questions">
+
+<button onclick="generateQuestionFields()" class="teacher-btn">Generate Question Fields</button>
+
+<div id="questionFields"></div>
+
+<button onclick="addQuestions()" class="teacher-btn">Add All Questions</button>
+
+<br><br>
+
+<label>Exam Duration (minutes)</label>
+<input id="duration" type="number" min="1">
+
+<button onclick="createExam()" class="teacher-btn">Create Exam & Generate Code</button>
+
+<p id="examLink"></p>
+
+<br>
+
+<button onclick="window.location='previous.html'" class="teacher-btn">Previous Exams</button>
+
+<br>
+
+<a href="result.html">View All Results</a>
+
+<script src="script.js"></script>
+
+</body>
+</html>
